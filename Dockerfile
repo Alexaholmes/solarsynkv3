@@ -1,5 +1,4 @@
-ARG BUILD_FROM
-FROM $BUILD_FROM
+FROM ghcr.io/home-assistant/base:3.24
 
 # Install requirements for add-on
 RUN apk add --no-cache python3 py3-pip py3-requests py3-cryptography
