@@ -1,4 +1,8 @@
+
+
 ### 2026/12/29
+Version"3.0.35" - Fix Docker build compatibility with HA Supervisor 2026
+
 Version "3.0.34" - Make inverter settings reads tolerant of Sunsynk API changes.
 - Keep all 338 existing settings sensor IDs and their value formatting.
 - Publish available values even if other fields (e.g. commBaudRate) are missing.
