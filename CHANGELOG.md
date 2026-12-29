@@ -1,3 +1,11 @@
+### 2026/12/29
+Version "3.0.34" - Make inverter settings reads tolerant of Sunsynk API changes.
+- Keep all 338 existing settings sensor IDs and their value formatting.
+- Publish available values even if other fields (e.g. commBaudRate) are missing.
+- Publish unavailable for missing/null known fields in a valid settings response.
+- Log missing and newly returned field names; reject empty or malformed settings responses.
+- No changes to inverter write-back or custom settings helper names.
+
 ### 2025/11/25
 Version "3.0.31" - Added newly-required nonce and sign to token request
 
